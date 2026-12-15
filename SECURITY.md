@@ -1,5 +1,7 @@
 # Security review of xmppc.py
 
+**VIBE CODED** - PoC in poc.py
+
 Review date: 2026-12-14. Scope: what a remote XMPP party (a contact, a room
 occupant, a room service, or a remote server) can do to a user running
 `xmppc.py`, in particular injecting terminal escape sequences. No fixes have
